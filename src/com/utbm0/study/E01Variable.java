@@ -1,6 +1,6 @@
 package com.utbm0.study;
 
-public class Variable {
+public class E01Variable {
     public static void main(String[] args) {
         // 변수 선언
         int age;

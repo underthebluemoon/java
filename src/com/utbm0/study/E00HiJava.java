@@ -1,6 +1,6 @@
 package com.utbm0.study;
 
-public class HiJava {
+public class E00HiJava {
     public static void main(String[] args) {
         System.out.println(1);
         System.out.print(2);
